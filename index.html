@@ -16,7 +16,7 @@ button,input,select{font:inherit}
 button,a,input,select{outline-offset:4px}
 header{position:sticky;top:0;z-index:10;background:#fffdfbf5;backdrop-filter:blur(15px);border-bottom:1px solid #e9e2ed}
 .nav{max-width:1280px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:12px 32px;gap:24px}
-.logo{width:185px;display:block}
+.logo{width:176px;display:block;content:url('assets/logo.webp')}
 .links{display:flex;flex:1;justify-content:flex-end;gap:30px;align-items:center;font-size:13px;font-weight:600}
 .links .btn{margin-left:8px}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 24px;border-radius:8px;background:#66288a;color:white;font-weight:bold;font-size:14px;border:0;cursor:pointer}
@@ -612,9 +612,9 @@ footer .logo{animation:logoSignal 7s ease-in-out infinite}
 .ticket-copy h2{margin:14px 0 18px;font:400 clamp(40px,4.5vw,58px)/1.08 Georgia,serif;color:#281731}
 .ticket-copy p{max-width:520px;margin:0;color:#695d70;font-size:17px;line-height:1.8}
 .ticket-card-wrap{text-align:center}
-.ticket-artwork{position:relative;width:100%;aspect-ratio:2.42/1;overflow:hidden;filter:drop-shadow(0 24px 34px rgba(62,20,72,.24));transition:transform .3s ease,filter .3s ease}
+.ticket-artwork{position:relative;width:100%;aspect-ratio:2.21/1;overflow:visible;filter:drop-shadow(0 24px 34px rgba(62,20,72,.24));transition:transform .3s ease,filter .3s ease}
 .ticket-artwork:hover{transform:translateY(-5px);filter:drop-shadow(0 30px 42px rgba(62,20,72,.3))}
-.ticket-artwork img{position:absolute;left:0;top:-12%;width:100%;height:auto;display:block}
+.ticket-artwork img{position:absolute;inset:0 auto auto 0;width:100%;height:auto;display:block}
 .ticket-card{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:24px 34px;align-items:center;min-height:220px;padding:34px 42px 70px 46px;border:1px solid rgba(255,255,255,.38);border-radius:24px;background:radial-gradient(circle at 85% 10%,rgba(225,60,161,.28),transparent 34%),linear-gradient(112deg,#451055 0%,#6f1b70 52%,#51125e 100%);box-shadow:0 26px 65px rgba(72,25,83,.3),inset 0 1px rgba(255,255,255,.13);color:#fff;text-align:left;overflow:hidden}
 .ticket-card:before{display:none}
 .ticket-card:after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 18%,rgba(255,255,255,.07) 42%,transparent 62%);pointer-events:none}
@@ -631,7 +631,7 @@ footer .logo{animation:logoSignal 7s ease-in-out infinite}
 .closing p{position:relative;z-index:1;margin:0 0 24px;color:#eaddeb;font-size:15px}
 .closing .btn{position:relative;z-index:1;min-height:44px;padding:11px 25px;background:linear-gradient(100deg,#a132a6,#d4388d);box-shadow:0 12px 28px rgba(15,0,20,.25)}
 footer{max-width:none;padding:25px max(32px,calc((100% - 1280px)/2));display:grid;grid-template-columns:180px 1fr auto;align-items:center;background:#230d2d;border-top:1px solid #c42e864f;color:#e8ddea}
-footer .logo{width:150px;filter:brightness(0) invert(1)}
+footer .logo{width:180px;filter:none}
 .footer-nav{display:flex;align-items:center;justify-content:center;gap:28px;font-size:13px;font-weight:600}
 .footer-nav a{transition:color .2s}.footer-nav a:hover{color:#ef61ad}
 .footer-social{display:flex;gap:10px}
@@ -1062,7 +1062,7 @@ h1,h2,.hero h1,.section h2,.dialogue-intro h2,.trade-hub-head h2,.speakers-copy 
 <p>Connect with regional business leaders, investors and key stakeholders from Sri Lanka, New Zealand and the wider South Asian region.</p>
 </div>
 <div class="ticket-card-wrap">
-<div class="ticket-artwork"><img src="assets/Golden Cinnamon Dialogue 2027 Ticket.png" alt="Cinnamon Dialogue 2027 General Admission ticket — LKR 7,500, including the Main Business Forum and Networking and Cocktails"></div>
+<div class="ticket-artwork"><img src="assets/ticket.webp" alt="Cinnamon Dialogue 2027 General Admission ticket — LKR 7,500, including the Main Business Forum and Networking and Cocktails"></div>
 </div>
 </div>
 </section>
