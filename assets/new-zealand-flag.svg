@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" role="img" aria-labelledby="title">
+  <title id="title">Flag of New Zealand</title>
+  <rect width="1200" height="600" fill="#012169"/>
+
+  <g>
+    <path d="M0 0 600 300M600 0 0 300" stroke="#fff" stroke-width="60"/>
+    <path d="M0 0 600 300M600 0 0 300" stroke="#c8102e" stroke-width="36"/>
+    <path d="M300 0v300M0 150h600" stroke="#fff" stroke-width="100"/>
+    <path d="M300 0v300M0 150h600" stroke="#c8102e" stroke-width="60"/>
+  </g>
+
+  <g fill="#cc142b" stroke="#fff" stroke-width="14" stroke-linejoin="miter">
+    <path d="m910 82 12 37 39 0-32 23 12 37-31-23-32 23 12-37-31-23 39 0z"/>
+    <path d="m1030 191 12 37 39 0-32 23 12 37-31-23-32 23 12-37-31-23 39 0z"/>
+    <path d="m770 224 12 37 39 0-32 23 12 37-31-23-32 23 12-37-31-23 39 0z"/>
+    <path d="m910 414 12 37 39 0-32 23 12 37-31-23-32 23 12-37-31-23 39 0z"/>
+  </g>
+</svg>
